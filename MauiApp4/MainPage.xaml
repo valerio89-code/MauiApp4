@@ -33,7 +33,7 @@
 
             <Button
       x:Name="CounterBtnReset"
-      Text="Click me" 
+      Text="Reset" 
       SemanticProperties.Hint="Counts the number of times you click"
       Clicked="OnResetClicked"
       HorizontalOptions="Fill" />
