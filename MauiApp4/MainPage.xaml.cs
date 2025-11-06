@@ -24,7 +24,7 @@
         private void OnResetClicked(object? sender, EventArgs e)
         {
             count = 0;
-            CounterBtn.Text = $"Reset done!";
+            CounterBtn.Text = $"Reset finally done!";
         }
     }
 }
